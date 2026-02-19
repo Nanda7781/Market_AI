@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="page-title">Sales Pitch Creator</h1>
+
+<div class="form-card">
+    <input type="text" id="pitch_product" placeholder="Product Name">
+    <input type="text" id="pitch_audience" placeholder="Target Audience">
+
+    <button onclick="generatePitch()">Generate Pitch</button>
+
+    <div id="pitch_result" class="result-box"></div>
+</div>
+
+{% endblock %}

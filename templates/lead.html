@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="page-title">Lead Scoring System</h1>
+
+<div class="form-card">
+
+    <input type="number" id="budget" placeholder="Budget">
+
+    <select id="company_size">
+        <option value="small">Small</option>
+        <option value="medium">Medium</option>
+        <option value="enterprise">Enterprise</option>
+    </select>
+
+    <select id="engagement">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+
+    <button onclick="calculateLead()">Calculate Score</button>
+
+    <div id="lead_result" class="result-box"></div>
+
+</div>
+
+{% endblock %}

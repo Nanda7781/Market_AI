@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="page-title">Campaign Generator</h1>
+
+<div class="form-card">
+    <input type="text" id="product" placeholder="Product Name">
+    <input type="text" id="audience" placeholder="Target Audience">
+    <input type="text" id="platform" placeholder="Marketing Platform">
+
+    <button onclick="generateCampaign()">Generate Campaign</button>
+
+    <div id="campaign_result" class="result-box"></div>
+</div>
+
+{% endblock %}
